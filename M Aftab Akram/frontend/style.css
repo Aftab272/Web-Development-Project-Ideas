@@ -469,6 +469,16 @@ button {
     filter: none !important;
 }
 
+/* Search Bar Highlight */
+#projectSearch::placeholder {
+    color: rgba(212, 175, 55, 0.6);
+    font-weight: 500;
+}
+#projectSearch:focus {
+    background-color: rgba(249, 115, 22, 0.08) !important;
+    border-radius: 30px;
+}
+
 /* Responsive */
 @media (max-width: 991px) {
     .navbar-collapse {
