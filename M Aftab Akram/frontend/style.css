@@ -482,11 +482,37 @@ button {
 /* Responsive */
 @media (max-width: 991px) {
     .navbar-collapse {
-        background: var(--bg-main);
-        padding: 1rem;
-        border-radius: 1rem;
-        margin-top: 1rem;
-        border: 1px solid var(--glass-border);
+        background: linear-gradient(135deg, var(--primary-orange), var(--primary-gold));
+        padding: 20px;
+        border-radius: 15px;
+        margin-top: 15px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        border: 1px solid rgba(255,255,255,0.2);
+    }
+    .navbar-collapse .nav-link {
+        color: #ffffff !important;
+        font-weight: 600;
+        padding: 10px;
+        border-bottom: 1px solid rgba(255,255,255,0.2);
+    }
+    .navbar-collapse .nav-link:hover,
+    .navbar-collapse .nav-link.active {
+        background: rgba(255,255,255,0.15);
+        border-radius: 8px;
+    }
+    .mobile-nav-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding-bottom: 15px;
+        margin-bottom: 15px;
+        border-bottom: 1px solid rgba(255,255,255,0.3);
+    }
+    .close-nav-btn {
+        background: transparent;
+        border: none;
+        color: #fff;
+        font-size: 1.5rem;
     }
     .timeline::before { left: 10px; }
     .timeline-dot { left: 1px; }
