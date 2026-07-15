@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muhammad Aftab Akram - Portfolio</title>
+    <meta name="description" content="Professional portfolio of Muhammad Aftab Akram, MERN Stack Developer & Graphic Designer.">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Swiper CSS (for reviews) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" />
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Bubble Cursor -->
+    <div class="cursor-dot" id="cursor-dot"></div>
+    <div class="cursor-outline" id="cursor-outline"></div>
+
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader-content">
+            <div class="loader-logo-wrapper">
+                <img src="https://avatars.githubusercontent.com/u/144983084?v=4" alt="Profile" class="loader-profile-pic">
+                <div class="loader-spin"></div>
+            </div>
+            <h2 class="loader-text">Aftab<span class="text-primary-gold">.</span></h2>
+            <div class="loading-bar-container">
+                <div class="loading-bar-fill"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header sticky-top glass-nav">
+        <div class="scroll-progress-bar" id="scroll-progress"></div>
+        <nav class="navbar navbar-expand-lg py-3">
+            <div class="container">
+                <a class="navbar-brand fw-bold fs-3 text-gradient" href="#">Aftab<span class="text-primary-gold">.</span></a>
+                <button class="navbar-toggler shadow-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <i class="bi bi-list fs-1 text-light toggle-icon"></i>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav mx-auto text-center gap-2 fw-medium">
+                        <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#reviews">Reviews</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                    </ul>
+                    <div class="d-flex justify-content-center gap-3 align-items-center mt-3 mt-lg-0">
+                        <button id="theme-toggle" class="btn btn-icon btn-glass-icon"><i class="bi bi-moon-stars-fill"></i></button>
+                        <a href="#" class="btn btn-outline-gold rounded-pill px-4 fw-medium">Resume</a>
+                        <a href="#contact" class="btn btn-primary-gold rounded-pill px-4 fw-medium btn-ripple">Hire Me</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero position-relative d-flex align-items-center min-vh-100 overflow-hidden">
+        <div id="particles-js" class="position-absolute w-100 h-100 top-0 start-0 z-0"></div>
+        <div class="container position-relative z-1 mt-n5">
+            <div class="row align-items-center flex-column-reverse flex-lg-row">
+                <div class="col-lg-7 text-center text-lg-start" data-aos="fade-right" data-aos-duration="1000">
+                    <span class="badge bg-glass text-primary-gold mb-4 px-3 py-2 rounded-pill border border-gold-light fs-6">
+                        <i class="bi bi-mortarboard-fill me-2"></i>5th Semester - BSCS
+                    </span>
+                    <h1 class="display-3 fw-bold mb-3 hero-title text-heading">
+                        Hi, I'm <span class="text-gradient d-block">Muhammad Aftab Akram</span>
+                    </h1>
+                    <h2 class="h3 mb-4 text-muted-custom">
+                        I am a <span class="typed-text text-primary-gold fw-bold"></span>
+                    </h2>
+                    <p class="lead mb-4 mx-auto mx-lg-0 max-w-lg text-muted-custom">
+                        Passionate about building modern, scalable web applications and delivering creative digital solutions that combine aesthetics with top-tier functionality.
+                    </p>
+                    <div class="d-flex gap-3 justify-content-center justify-content-lg-start mb-5">
+                        <a href="#projects" class="btn btn-primary-gold btn-lg rounded-pill px-4 btn-ripple shadow-gold fw-medium">View Projects</a>
+                        <a href="#contact" class="btn btn-glass btn-lg rounded-pill px-4 btn-ripple fw-medium">Contact Me</a>
+                    </div>
+                    <div class="social-links d-flex gap-3 justify-content-center justify-content-lg-start">
+                        <a href="https://github.com/Aftab272" target="_blank" class="social-icon" data-tilt data-tilt-scale="1.2"><i class="bi bi-github"></i></a>
+                        <a href="#" class="social-icon" data-tilt data-tilt-scale="1.2"><i class="bi bi-linkedin"></i></a>
+                        <a href="#" class="social-icon" data-tilt data-tilt-scale="1.2"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="social-icon" data-tilt data-tilt-scale="1.2"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="social-icon" data-tilt data-tilt-scale="1.2"><i class="bi bi-tiktok"></i></a>
+                        <a href="#" class="social-icon" data-tilt data-tilt-scale="1.2"><i class="bi bi-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-5 mb-5 mb-lg-0 text-center" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="200">
+                    <div class="hero-image-wrapper mx-auto position-relative" data-tilt data-tilt-max="10" data-tilt-speed="400" data-tilt-glare="true" data-tilt-max-glare="0.3">
+                        <div class="blob-shape"></div>
+                        <img src="https://avatars.githubusercontent.com/u/144983084?v=4" alt="Muhammad Aftab Akram" class="img-fluid hero-img position-relative z-1 rounded-circle border-gold-glow">
+                        <div class="floating-badge badge-1 glass-card px-4 py-3 rounded-pill position-absolute"><i class="bi bi-code-slash text-primary-gold me-2"></i>MERN Stack</div>
+                        <div class="floating-badge badge-2 glass-card px-4 py-3 rounded-pill position-absolute"><i class="bi bi-palette-fill text-primary-orange me-2"></i>UI/UX Design</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About & Bio Section -->
+    <section id="about" class="py-5 section-bg">
+        <div class="container py-5">
+            <div class="row align-items-center">
+                <div class="col-lg-5 mb-5 mb-lg-0" data-aos="fade-right">
+                    <div class="about-img-box glass-card p-2 rounded-4 position-relative" data-tilt>
+                        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600&h=800&fit=crop" alt="Working" class="img-fluid rounded-4 w-100 object-fit-cover" style="height: 500px;">
+                        <div class="experience-badge glass-card rounded-4 p-4 text-center position-absolute bottom-0 end-0 m-n3 shadow-lg">
+                            <h2 class="display-5 fw-bold text-primary-gold mb-0 counter" data-target="2">0</h2>
+                            <p class="mb-0 fw-medium">Years<br>Experience</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-7 ps-lg-5" data-aos="fade-left">
+                    <h6 class="text-primary-gold fw-bold text-uppercase tracking-wide mb-2">About Me</h6>
+                    <h2 class="display-5 fw-bold mb-4 text-heading">Professional Bio</h2>
+                    <p class="lead text-muted-custom mb-4">
+                        Hi, I'm Muhammad Aftab Akram, a passionate MERN Stack Developer and Graphic Designer currently pursuing a BS Computer Science (Software Engineering) at COMSATS University Islamabad.
+                    </p>
+                    <p class="text-muted-custom mb-4">
+                        I enjoy building modern, scalable and user-friendly web applications while continuously learning new technologies. Alongside web development, I specialize in Graphic Designing, Branding, Canva, Social Media Content Creation and YouTube Automation. My goal is to deliver high-quality digital solutions that combine creativity with functionality.
+                    </p>
+                    
+                    <div class="row g-4 mt-2">
+                        <div class="col-md-6">
+                            <div class="glass-card p-4 rounded-4 h-100 border-hover">
+                                <i class="bi bi-bullseye fs-1 text-primary-orange mb-3"></i>
+                                <h4 class="h5 fw-bold text-heading">Mission</h4>
+                                <p class="text-muted-custom mb-0 small">To build scalable digital products that solve real-world problems elegantly.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="glass-card p-4 rounded-4 h-100 border-hover">
+                                <i class="bi bi-eye-fill fs-1 text-primary-green mb-3"></i>
+                                <h4 class="h5 fw-bold text-heading">Vision</h4>
+                                <p class="text-muted-custom mb-0 small">To become an industry-leading software engineer and creative entrepreneur.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="py-5">
+        <div class="container py-5">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h6 class="text-primary-gold fw-bold text-uppercase tracking-wide mb-2">Academic Journey</h6>
+                <h2 class="display-5 fw-bold text-heading">Education</h2>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <div class="timeline position-relative">
+                        <!-- Timeline Item 1 -->
+                        <div class="timeline-item position-relative mb-5" data-aos="fade-up">
+                            <div class="timeline-dot bg-primary-gold rounded-circle position-absolute"></div>
+                            <div class="glass-card p-4 p-md-5 rounded-4 ms-5 border-hover">
+                                <span class="badge bg-primary-gold text-dark mb-3 px-3 py-2 rounded-pill fw-bold">2024–2029</span>
+                                <h3 class="h4 fw-bold text-heading mb-1">BS Computer Science (Software Engineering)</h3>
+                                <h5 class="text-primary-gold mb-3">COMSATS University Islamabad</h5>
+                                <p class="text-muted-custom mb-0"><i class="bi bi-bookmark-star-fill text-primary-orange me-2"></i>Currently in <strong>5th Semester</strong>.</p>
+                            </div>
+                        </div>
+                        <!-- Timeline Item 2 -->
+                        <div class="timeline-item position-relative mb-5" data-aos="fade-up" data-aos-delay="100">
+                            <div class="timeline-dot bg-primary-green rounded-circle position-absolute"></div>
+                            <div class="glass-card p-4 p-md-5 rounded-4 ms-5 border-hover">
+                                <span class="badge bg-primary-green text-white mb-3 px-3 py-2 rounded-pill fw-bold">Intermediate</span>
+                                <h3 class="h4 fw-bold text-heading mb-1">FSc (Pre-Medical)</h3>
+                                <h5 class="text-primary-green mb-0">Muslim College Multan (Adda Billi Wala)</h5>
+                            </div>
+                        </div>
+                        <!-- Timeline Item 3 -->
+                        <div class="timeline-item position-relative" data-aos="fade-up" data-aos-delay="200">
+                            <div class="timeline-dot bg-primary-orange rounded-circle position-absolute"></div>
+                            <div class="glass-card p-4 p-md-5 rounded-4 ms-5 border-hover">
+                                <span class="badge bg-primary-orange text-white mb-3 px-3 py-2 rounded-pill fw-bold">Matriculation</span>
+                                <h3 class="h4 fw-bold text-heading mb-1">Matric</h3>
+                                <h5 class="text-primary-orange mb-0">Government High School Dokota</h5>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="py-5 section-bg">
+        <div class="container py-5">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h6 class="text-primary-gold fw-bold text-uppercase tracking-wide mb-2">Professional Work</h6>
+                <h2 class="display-5 fw-bold text-heading">Experience</h2>
+            </div>
+            <div class="row g-4">
+                <!-- Experience 1 -->
+                <div class="col-lg-6" data-aos="fade-up">
+                    <div class="glass-card p-4 p-xl-5 rounded-4 h-100 border-hover">
+                        <div class="d-flex justify-content-between align-items-start mb-4">
+                            <div>
+                                <h3 class="h4 fw-bold text-heading mb-1">Founder & Owner</h3>
+                                <h5 class="text-primary-gold mb-2">Creative Stack Agency</h5>
+                            </div>
+                            <a href="https://creative-stack-agency-phi.vercel.app/" target="_blank" class="btn btn-icon btn-glass-icon"><i class="bi bi-box-arrow-up-right"></i></a>
+                        </div>
+                        <p class="text-muted-custom fw-medium mb-3 border-bottom border-secondary pb-2">Responsibilities</p>
+                        <ul class="list-unstyled row g-2">
+                            <li class="col-sm-6 text-muted-custom"><i class="bi bi-check-circle-fill text-primary-gold me-2"></i>Client Management</li>
+                            <li class="col-sm-6 text-muted-custom"><i class="bi bi-check-circle-fill text-primary-gold me-2"></i>Project Management</li>
+                            <li class="col-sm-6 text-muted-custom"><i class="bi bi-check-circle-fill text-primary-gold me-2"></i>MERN Stack Dev</li>
+                            <li class="col-sm-6 text-muted-custom"><i class="bi bi-check-circle-fill text-primary-gold me-2"></i>Graphic Designing</li>
+                            <li class="col-sm-6 text-muted-custom"><i class="bi bi-check-circle-fill text-primary-gold me-2"></i>Branding & UI/UX</li>
+                            <li class="col-sm-6 text-muted-custom"><i class="bi bi-check-circle-fill text-primary-gold me-2"></i>Digital Marketing</li>
+                            <li class="col-sm-6 text-muted-custom"><i class="bi bi-check-circle-fill text-primary-gold me-2"></i>SEO</li>
+                            <li class="col-sm-6 text-muted-custom"><i class="bi bi-check-circle-fill text-primary-gold me-2"></i>YouTube Automation</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- Experience 2 -->
+                <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="glass-card p-4 p-xl-5 rounded-4 h-100 border-hover">
+                        <div class="d-flex justify-content-between align-items-start mb-4">
+                            <div>
+                                <h3 class="h4 fw-bold text-heading mb-1">Team Member</h3>
+                                <h5 class="text-primary-green mb-2">Team4Stack</h5>
+                            </div>
+                            <a href="https://www.team4stack.com" target="_blank" class="btn btn-icon btn-glass-icon"><i class="bi bi-box-arrow-up-right"></i></a>
+                        </div>
+                        <p class="text-muted-custom fw-medium mb-3 border-bottom border-secondary pb-2">Responsibilities</p>
+                        <ul class="list-unstyled row g-2">
+                            <li class="col-sm-6 text-muted-custom"><i class="bi bi-check-circle-fill text-primary-green me-2"></i>Frontend Dev</li>
+                            <li class="col-sm-6 text-muted-custom"><i class="bi bi-check-circle-fill text-primary-green me-2"></i>Backend Dev</li>
+                            <li class="col-sm-6 text-muted-custom"><i class="bi bi-check-circle-fill text-primary-green me-2"></i>API Integration</li>
+                            <li class="col-sm-6 text-muted-custom"><i class="bi bi-check-circle-fill text-primary-green me-2"></i>Git & GitHub</li>
+                            <li class="col-sm-6 text-muted-custom"><i class="bi bi-check-circle-fill text-primary-green me-2"></i>MongoDB</li>
+                            <li class="col-sm-6 text-muted-custom"><i class="bi bi-check-circle-fill text-primary-green me-2"></i>PostgreSQL</li>
+                            <li class="col-sm-6 text-muted-custom"><i class="bi bi-check-circle-fill text-primary-green me-2"></i>Responsive Websites</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-5">
+        <div class="container py-5">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h6 class="text-primary-gold fw-bold text-uppercase tracking-wide mb-2">My Expertise</h6>
+                <h2 class="display-5 fw-bold text-heading">Technical Skills</h2>
+            </div>
+            
+            <div class="row g-4">
+                <!-- Frontend -->
+                <div class="col-md-6 col-lg-4" data-aos="fade-up">
+                    <div class="glass-card p-4 rounded-4 h-100">
+                        <h4 class="text-heading mb-4 d-flex align-items-center"><i class="bi bi-browser-edge text-primary-gold me-3 fs-3"></i>Frontend</h4>
+                        
+                        <div class="mb-3">
+                            <div class="d-flex justify-content-between text-muted-custom mb-1"><small>HTML5 & CSS3</small><small>95%</small></div>
+                            <div class="progress custom-progress bg-dark"><div class="progress-bar bg-primary-gold progress-animated" role="progressbar" style="width: 0%" data-width="95%"></div></div>
+                        </div>
+                        <div class="mb-3">
+                            <div class="d-flex justify-content-between text-muted-custom mb-1"><small>JavaScript</small><small>90%</small></div>
+                            <div class="progress custom-progress bg-dark"><div class="progress-bar bg-primary-gold progress-animated" role="progressbar" style="width: 0%" data-width="90%"></div></div>
+                        </div>
+                        <div class="mb-3">
+                            <div class="d-flex justify-content-between text-muted-custom mb-1"><small>React.js & Next.js</small><small>85%</small></div>
+                            <div class="progress custom-progress bg-dark"><div class="progress-bar bg-primary-gold progress-animated" role="progressbar" style="width: 0%" data-width="85%"></div></div>
+                        </div>
+                        <div class="mb-0">
+                            <div class="d-flex justify-content-between text-muted-custom mb-1"><small>Bootstrap</small><small>90%</small></div>
+                            <div class="progress custom-progress bg-dark"><div class="progress-bar bg-primary-gold progress-animated" role="progressbar" style="width: 0%" data-width="90%"></div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Backend & DB -->
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="glass-card p-4 rounded-4 h-100">
+                        <h4 class="text-heading mb-4 d-flex align-items-center"><i class="bi bi-server text-primary-green me-3 fs-3"></i>Backend & DB</h4>
+                        
+                        <div class="mb-3">
+                            <div class="d-flex justify-content-between text-muted-custom mb-1"><small>Node.js & Express.js</small><small>85%</small></div>
+                            <div class="progress custom-progress bg-dark"><div class="progress-bar bg-primary-green progress-animated" role="progressbar" style="width: 0%" data-width="85%"></div></div>
+                        </div>
+                        <div class="mb-3">
+                            <div class="d-flex justify-content-between text-muted-custom mb-1"><small>MongoDB & PostgreSQL</small><small>80%</small></div>
+                            <div class="progress custom-progress bg-dark"><div class="progress-bar bg-primary-green progress-animated" role="progressbar" style="width: 0%" data-width="80%"></div></div>
+                        </div>
+                        <div class="mb-3">
+                            <div class="d-flex justify-content-between text-muted-custom mb-1"><small>REST APIs & JWT</small><small>90%</small></div>
+                            <div class="progress custom-progress bg-dark"><div class="progress-bar bg-primary-green progress-animated" role="progressbar" style="width: 0%" data-width="90%"></div></div>
+                        </div>
+                        <div class="mb-0">
+                            <div class="d-flex justify-content-between text-muted-custom mb-1"><small>Prisma ORM</small><small>75%</small></div>
+                            <div class="progress custom-progress bg-dark"><div class="progress-bar bg-primary-green progress-animated" role="progressbar" style="width: 0%" data-width="75%"></div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tools & Design -->
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="glass-card p-4 rounded-4 h-100">
+                        <h4 class="text-heading mb-4 d-flex align-items-center"><i class="bi bi-tools text-primary-orange me-3 fs-3"></i>Tools & Design</h4>
+                        
+                        <div class="mb-3">
+                            <div class="d-flex justify-content-between text-muted-custom mb-1"><small>Git, GitHub, Docker</small><small>85%</small></div>
+                            <div class="progress custom-progress bg-dark"><div class="progress-bar bg-primary-orange progress-animated" role="progressbar" style="width: 0%" data-width="85%"></div></div>
+                        </div>
+                        <div class="mb-3">
+                            <div class="d-flex justify-content-between text-muted-custom mb-1"><small>Canva & Photoshop</small><small>95%</small></div>
+                            <div class="progress custom-progress bg-dark"><div class="progress-bar bg-primary-orange progress-animated" role="progressbar" style="width: 0%" data-width="95%"></div></div>
+                        </div>
+                        <div class="mb-3">
+                            <div class="d-flex justify-content-between text-muted-custom mb-1"><small>Logo Design & Branding</small><small>90%</small></div>
+                            <div class="progress custom-progress bg-dark"><div class="progress-bar bg-primary-orange progress-animated" role="progressbar" style="width: 0%" data-width="90%"></div></div>
+                        </div>
+                        <div class="mb-0">
+                            <div class="d-flex justify-content-between text-muted-custom mb-1"><small>SEO & Social Media</small><small>85%</small></div>
+                            <div class="progress custom-progress bg-dark"><div class="progress-bar bg-primary-orange progress-animated" role="progressbar" style="width: 0%" data-width="85%"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Other Skills Tags -->
+            <div class="mt-5 text-center" data-aos="fade-up">
+                <p class="text-muted-custom mb-3">Other Programming & Digital Skills:</p>
+                <div class="d-flex flex-wrap justify-content-center gap-2">
+                    <span class="badge bg-glass text-heading border border-secondary px-3 py-2 rounded-pill">Java</span>
+                    <span class="badge bg-glass text-heading border border-secondary px-3 py-2 rounded-pill">C++</span>
+                    <span class="badge bg-glass text-heading border border-secondary px-3 py-2 rounded-pill">VS Code</span>
+                    <span class="badge bg-glass text-heading border border-secondary px-3 py-2 rounded-pill">Postman</span>
+                    <span class="badge bg-glass text-heading border border-secondary px-3 py-2 rounded-pill">Vercel</span>
+                    <span class="badge bg-glass text-heading border border-secondary px-3 py-2 rounded-pill">Netlify</span>
+                    <span class="badge bg-glass text-heading border border-secondary px-3 py-2 rounded-pill">YouTube Automation</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-5 section-bg">
+        <div class="container py-5">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h6 class="text-primary-gold fw-bold text-uppercase tracking-wide mb-2">My Portfolio</h6>
+                <h2 class="display-5 fw-bold text-heading">Featured Projects</h2>
+                <p class="text-muted-custom max-w-lg mx-auto mt-3">Sourced dynamically from GitHub using REST API.</p>
+            </div>
+
+            <div class="row mb-5 justify-content-center" data-aos="fade-up">
+                <div class="col-md-8 col-lg-6">
+                    <div class="search-box glass-card rounded-pill d-flex align-items-center px-3 py-2">
+                        <i class="bi bi-search text-muted-custom ms-2"></i>
+                        <input type="text" id="projectSearch" class="form-control bg-transparent border-0 text-heading shadow-none ms-2" placeholder="Search repositories...">
+                    </div>
+                </div>
+            </div>
+
+            <div id="projects-container" class="row g-4">
+                <!-- Projects injected by JS -->
+            </div>
+            
+            <div id="projects-loader" class="text-center py-5">
+                <div class="spinner-border text-primary-gold" role="status">
+                    <span class="visually-hidden">Loading projects...</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-5">
+        <div class="container py-5">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h6 class="text-primary-gold fw-bold text-uppercase tracking-wide mb-2">What I Do</h6>
+                <h2 class="display-5 fw-bold text-heading">Services</h2>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4" data-aos="fade-up">
+                    <div class="service-card glass-card p-4 p-xl-5 rounded-4 text-center h-100 border-hover" data-tilt data-tilt-max="5">
+                        <div class="icon-box bg-glass mx-auto mb-4 rounded-circle d-flex align-items-center justify-content-center" style="width: 80px; height: 80px;">
+                            <i class="bi bi-code-square fs-1 text-primary-gold"></i>
+                        </div>
+                        <h4 class="text-heading fw-bold mb-3">MERN Stack Dev</h4>
+                        <p class="text-muted-custom mb-0">Building robust, scalable, and secure full-stack applications using MongoDB, Express, React, and Node.js.</p>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-card glass-card p-4 p-xl-5 rounded-4 text-center h-100 border-hover" data-tilt data-tilt-max="5">
+                        <div class="icon-box bg-glass mx-auto mb-4 rounded-circle d-flex align-items-center justify-content-center" style="width: 80px; height: 80px;">
+                            <i class="bi bi-palette fs-1 text-primary-orange"></i>
+                        </div>
+                        <h4 class="text-heading fw-bold mb-3">UI/UX & Graphics</h4>
+                        <p class="text-muted-custom mb-0">Crafting stunning visual identities, branding, logo designs, and intuitive user interfaces focusing on user experience.</p>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-card glass-card p-4 p-xl-5 rounded-4 text-center h-100 border-hover" data-tilt data-tilt-max="5">
+                        <div class="icon-box bg-glass mx-auto mb-4 rounded-circle d-flex align-items-center justify-content-center" style="width: 80px; height: 80px;">
+                            <i class="bi bi-play-btn fs-1 text-primary-green"></i>
+                        </div>
+                        <h4 class="text-heading fw-bold mb-3">YouTube & SEO</h4>
+                        <p class="text-muted-custom mb-0">Expert YouTube automation, video optimization, digital marketing, and SEO strategies for maximum reach.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="py-5 section-bg">
+        <div class="container py-5">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h6 class="text-primary-gold fw-bold text-uppercase tracking-wide mb-2">Testimonials</h6>
+                <h2 class="display-5 fw-bold text-heading">Client Reviews</h2>
+            </div>
+            
+            <div class="row justify-content-center" data-aos="fade-up">
+                <div class="col-lg-10">
+                    <!-- Swiper -->
+                    <div class="swiper reviewsSwiper pb-5">
+                        <div class="swiper-wrapper">
+                            <!-- Review 1 -->
+                            <div class="swiper-slide">
+                                <div class="review-card glass-card p-5 rounded-4 text-center mx-3 border-hover">
+                                    <i class="bi bi-quote fs-1 text-primary-gold mb-3 d-block opacity-50"></i>
+                                    <p class="lead text-heading fst-italic mb-4">"Aftab is an exceptional developer. He delivered our agency website perfectly with an amazing UI. His skills in MERN stack and design are top-notch!"</p>
+                                    <div class="text-warning mb-3">
+                                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                                    </div>
+                                    <img src="https://ui-avatars.com/api/?name=Ali+Raza&background=D4AF37&color=fff" alt="Client" class="rounded-circle mb-3 shadow" width="70" height="70">
+                                    <h5 class="fw-bold text-heading mb-1">Ali Raza</h5>
+                                    <p class="text-muted-custom mb-0 small">CEO, TechNova</p>
+                                </div>
+                            </div>
+                            <!-- Review 2 -->
+                            <div class="swiper-slide">
+                                <div class="review-card glass-card p-5 rounded-4 text-center mx-3 border-hover">
+                                    <i class="bi bi-quote fs-1 text-primary-gold mb-3 d-block opacity-50"></i>
+                                    <p class="lead text-heading fst-italic mb-4">"Great experience working with him. He completely rebranded my YouTube channel and managed the SEO perfectly. Highly recommended for digital services."</p>
+                                    <div class="text-warning mb-3">
+                                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                                    </div>
+                                    <img src="https://ui-avatars.com/api/?name=Sarah+Khan&background=16A34A&color=fff" alt="Client" class="rounded-circle mb-3 shadow" width="70" height="70">
+                                    <h5 class="fw-bold text-heading mb-1">Sarah Khan</h5>
+                                    <p class="text-muted-custom mb-0 small">Content Creator</p>
+                                </div>
+                            </div>
+                            <!-- Review 3 -->
+                            <div class="swiper-slide">
+                                <div class="review-card glass-card p-5 rounded-4 text-center mx-3 border-hover">
+                                    <i class="bi bi-quote fs-1 text-primary-gold mb-3 d-block opacity-50"></i>
+                                    <p class="lead text-heading fst-italic mb-4">"Creative Stack Agency transformed our business online presence. From the logo to the full e-commerce site, everything was beautifully crafted."</p>
+                                    <div class="text-warning mb-3">
+                                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                                    </div>
+                                    <img src="https://ui-avatars.com/api/?name=Usman+Shah&background=F97316&color=fff" alt="Client" class="rounded-circle mb-3 shadow" width="70" height="70">
+                                    <h5 class="fw-bold text-heading mb-1">Usman Shah</h5>
+                                    <p class="text-muted-custom mb-0 small">E-commerce Owner</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-pagination"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-5">
+        <div class="container py-5">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h6 class="text-primary-gold fw-bold text-uppercase tracking-wide mb-2">Get in Touch</h6>
+                <h2 class="display-5 fw-bold text-heading">Contact Me</h2>
+            </div>
+            
+            <div class="row g-5">
+                <div class="col-lg-5" data-aos="fade-right">
+                    <div class="glass-card p-4 p-xl-5 rounded-4 h-100">
+                        <h3 class="fw-bold text-heading mb-4">Contact Information</h3>
+                        <p class="text-muted-custom mb-5">Feel free to reach out to me for any project inquiries, collaborations, or just to say hi!</p>
+                        
+                        <div class="d-flex align-items-center mb-4 contact-item">
+                            <div class="icon-box bg-glass rounded-circle d-flex align-items-center justify-content-center me-4" style="width: 60px; height: 60px; min-width: 60px;">
+                                <i class="bi bi-envelope-fill fs-3 text-primary-gold"></i>
+                            </div>
+                            <div>
+                                <h5 class="fw-bold text-heading mb-1">Email</h5>
+                                <a href="mailto:ranaaftabakram982@gmail.com" class="text-muted-custom text-decoration-none hover-gold">ranaaftabakram982@gmail.com</a>
+                            </div>
+                        </div>
+                        
+                        <div class="d-flex align-items-center mb-4 contact-item">
+                            <div class="icon-box bg-glass rounded-circle d-flex align-items-center justify-content-center me-4" style="width: 60px; height: 60px; min-width: 60px;">
+                                <i class="bi bi-telephone-fill fs-3 text-primary-green"></i>
+                            </div>
+                            <div>
+                                <h5 class="fw-bold text-heading mb-1">Phone & WhatsApp</h5>
+                                <a href="tel:+923027434569" class="text-muted-custom text-decoration-none hover-gold">+92 302 7434569</a>
+                            </div>
+                        </div>
+                        
+                        <div class="d-flex align-items-center contact-item">
+                            <div class="icon-box bg-glass rounded-circle d-flex align-items-center justify-content-center me-4" style="width: 60px; height: 60px; min-width: 60px;">
+                                <i class="bi bi-geo-alt-fill fs-3 text-primary-orange"></i>
+                            </div>
+                            <div>
+                                <h5 class="fw-bold text-heading mb-1">Location</h5>
+                                <p class="text-muted-custom mb-0">Islamabad, Pakistan</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-7" data-aos="fade-left">
+                    <div class="glass-card p-4 p-xl-5 rounded-4 h-100">
+                        <form id="contactForm">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <div class="form-floating mb-3">
+                                        <input type="text" class="form-control bg-glass border-0 text-heading shadow-none" id="name" placeholder="Your Name" required>
+                                        <label for="name" class="text-muted-custom">Your Name</label>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="form-floating mb-3">
+                                        <input type="email" class="form-control bg-glass border-0 text-heading shadow-none" id="email" placeholder="Your Email" required>
+                                        <label for="email" class="text-muted-custom">Your Email</label>
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <div class="form-floating mb-3">
+                                        <input type="text" class="form-control bg-glass border-0 text-heading shadow-none" id="subject" placeholder="Subject" required>
+                                        <label for="subject" class="text-muted-custom">Subject</label>
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <div class="form-floating mb-4">
+                                        <textarea class="form-control bg-glass border-0 text-heading shadow-none" placeholder="Message" id="message" style="height: 150px" required></textarea>
+                                        <label for="message" class="text-muted-custom">Message</label>
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <button type="submit" class="btn btn-primary-gold btn-lg rounded-pill px-5 w-100 btn-ripple fw-medium">Send Message <i class="bi bi-send ms-2"></i></button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Map Placeholder -->
+            <div class="row mt-5" data-aos="fade-up">
+                <div class="col-12">
+                    <div class="glass-card p-2 rounded-4 overflow-hidden" style="height: 400px;">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d212645.32758410726!2d72.9118534887309!3d33.61611624647311!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38dfbfd07891722f%3A0x6059515c3bdb02b6!2sIslamabad%2C%20Islamabad%20Capital%20Territory%2C%20Pakistan!5e0!3m2!1sen!2s!4v1700000000000!5m2!1sen!2s" width="100%" height="100%" style="border:0; filter: invert(90%) hue-rotate(180deg);" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer pt-5 pb-4 section-bg border-top border-secondary position-relative">
+        <a href="#home" class="back-to-top btn btn-primary-gold rounded-circle position-absolute top-0 start-50 translate-middle shadow-lg" style="width: 50px; height: 50px; display: flex; align-items: center; justify-content: center;">
+            <i class="bi bi-arrow-up fs-4"></i>
+        </a>
+        <div class="container">
+            <div class="row g-4 mb-4 justify-content-between">
+                <div class="col-lg-4 col-md-6">
+                    <a class="navbar-brand fw-bold fs-2 text-gradient d-inline-block mb-3" href="#">Aftab<span class="text-primary-gold">.</span></a>
+                    <p class="text-muted-custom mb-4">Building digital experiences that combine beautiful design with exceptional performance.</p>
+                    <div class="d-flex gap-3">
+                        <a href="https://github.com/Aftab272" class="social-icon-sm" data-tilt><i class="bi bi-github"></i></a>
+                        <a href="#" class="social-icon-sm" data-tilt><i class="bi bi-linkedin"></i></a>
+                        <a href="#" class="social-icon-sm" data-tilt><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="social-icon-sm" data-tilt><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="social-icon-sm" data-tilt><i class="bi bi-tiktok"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-3 col-6">
+                    <h5 class="text-heading fw-bold mb-3">Quick Links</h5>
+                    <ul class="list-unstyled footer-links">
+                        <li class="mb-2"><a href="#home">Home</a></li>
+                        <li class="mb-2"><a href="#about">About</a></li>
+                        <li class="mb-2"><a href="#projects">Projects</a></li>
+                        <li class="mb-2"><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-3 col-6">
+                    <h5 class="text-heading fw-bold mb-3">Services</h5>
+                    <ul class="list-unstyled footer-links">
+                        <li class="mb-2"><a href="#">MERN Stack Dev</a></li>
+                        <li class="mb-2"><a href="#">UI/UX Design</a></li>
+                        <li class="mb-2"><a href="#">Graphic Design</a></li>
+                        <li class="mb-2"><a href="#">SEO & Marketing</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="text-center border-top border-secondary pt-4">
+                <p class="text-muted-custom mb-0">&copy; 2026 Muhammad Aftab Akram. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <!-- jQuery (required for some Bootstrap components, optional) -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- Typed JS -->
+    <script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
+    <!-- Vanilla Tilt JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js"></script>
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+    <!-- Particles JS -->
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
